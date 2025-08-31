@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rock Paper Scissor Game</title>
+  <link rel="stylesheet" href="game.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <header>
+    <button id="togglebtn">🌑</button>
+    <h1 class="head2">ROCK PAPER SCISSOR GAME WITH COMPUTER</h1>
+  </header>
+
+  <button class="reset" onclick="resetGame()">RESET THE TOUR</button>
+
+  <div class="score">
+    <h5 class="player">PLAYER SCORE: </h5>
+    <h5 class="computer">COMPUTER SCORE:</h5>
+    <input type="text" id="pscore" value="0" readonly>
+    <input type="text" id="cscore" value="0" readonly>
+  </div>
+
+  <div>
+    <input type="text" id="result" value="Make your move!" readonly>
+  </div>
+
+  <div class="images">
+    <div id="playerimg"></div>
+    <h5 class="vs">VS</h5>
+    <div id="computerimg"></div>
+  </div>
+
+  <p class="option">Choose your move, rock, paper, or scissor?</p>
+
+  <div class="buttons">
+    <button class="btn1" onclick="playerchoice('rock')">ROCK</button>
+    <button class="btn2" onclick="playerchoice('paper')">PAPER</button>
+    <button class="btn3" onclick="playerchoice('scissor')">SCISSOR</button>
+  </div>
+</body>
+</html>

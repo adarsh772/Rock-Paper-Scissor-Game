@@ -1,0 +1,57 @@
+# Rock, Paper, Scissors Game
+
+A simple and interactive **Rock, Paper, Scissors** game built using **HTML, CSS, and JavaScript**. This project is designed for beginners to practice web development and learn how to handle **user input, game logic, and DOM manipulation**.
+
+---
+
+## 🎮 Game Overview
+
+- The game allows a player to select **Rock**, **Paper**, or **Scissors**.
+- The computer randomly selects its move.
+- The winner is decided based on the standard rules:
+  - Rock beats Scissors
+  - Scissors beats Paper
+  - Paper beats Rock
+- The game keeps track of scores for both the player and the computer.
+
+---
+
+## 💻 Features
+
+- **Interactive UI:** Clickable buttons for Rock, Paper, and Scissors.
+- **Scoreboard:** Shows player and computer scores in real-time.
+- **Dynamic images:** Displays the selected moves of both player and computer.
+- **Responsive design:** Works on desktop and mobile screens.
+- **Optional Dark/Light Theme:** Toggle button to switch between themes (if implemented).
+
+---
+
+## 🛠️ Technologies Used
+
+- **HTML5** – Structure of the game.
+- **CSS3** – Styling and layout.
+- **JavaScript (ES6)** – Game logic and DOM manipulation.
+
+---
+
+## 🚀 How to Run
+
+1. Clone or download the repository.
+2. Open `index.html` in any modern web browser.
+3. Start playing by clicking on your move (Rock, Paper, or Scissors).
+
+---
+
+## 🤝 Contributing
+
+Feel free to fork this repository and add your own improvements, such as:
+
+- Score reset button
+- Animation effects
+- Multiplayer mode
+
+---
+
+## 📄 License
+
+This project is **open-source** and free to use for learning and personal purposes.

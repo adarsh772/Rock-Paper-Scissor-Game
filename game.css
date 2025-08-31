@@ -1,0 +1,194 @@
+/* Base Style */
+* {
+  font-family: Arial, sans-serif;
+}
+body{
+  
+  background-color: #d9d9d9;
+  font-family: Arial, sans-serif;
+}
+.play{ background-color: #df2e38; border-radius: 15px; color: white; height: 90px; width:180px; margin: 20px; position: absolute; top: 220px; left: 300px; font-size: 30px; font-weight: bold; border: none;}
+.para{ position: absolute; top: 150px; left: 130px; font-size: 40px; font-weight: bold; color: #070a52; position: absolute; left: 550px; top: 200px;}
+#togglebtn {
+  background-color: transparent;
+  border: none;
+  position: absolute;
+  top: 40px;
+  left: 1450px;
+  cursor: pointer;
+  font-size: 30px;
+}
+
+.head2 {
+  position: absolute;
+  left: 320px;
+  font-size: 40px;
+  color: #070a52;
+}
+
+.reset {
+  position: absolute;
+  top: 110px;
+  left: 690px;
+  font-size: medium;
+  font-weight: bold;
+  border: none;
+  background-color: #d9d9d9;
+}
+
+.score {
+  font-size: large;
+  font-weight: bold;
+  display: flex;
+}
+
+.player {
+  position: absolute;
+  top: 130px;
+  left: 50px;
+}
+
+.computer {
+  position: absolute;
+  top: 130px;
+  left: 1150px;
+}
+
+#pscore, #cscore {
+  width: 50px;
+  height: 30px;
+  text-align: start;
+  font-weight: bold;
+  border: none;
+  position: absolute;
+  top: 147px;
+  background-color: #d9d9d9;
+}
+
+#pscore { left: 180px; }
+#cscore { left: 1305px; }
+
+#result {
+  position: absolute;
+  top: 200px;
+  left: 650px;
+  font-size: xx-large;
+  font-weight: bold;
+  color: #af2d2d;
+  border: none;
+  background-color: #d9d9d9;
+}
+
+.images {
+  display: flex;
+}
+
+#playerimg, #computerimg {
+  height: 150px;
+  width: 150px;
+  position: absolute;
+  top: 280px;
+}
+
+#playerimg { left: 500px; }
+#computerimg { left: 900px; }
+
+.vs {
+  position: absolute;
+  left: 750px;
+  top: 300px;
+  font-size: xx-large;
+}
+
+.option {
+  position: absolute;
+  top: 500px;
+  left: 630px;
+  color: rgb(37, 37, 37);
+}
+
+.buttons {
+  display: flex;
+}
+
+.btn1, .btn2, .btn3 {
+  background-color: #df2e38;
+  border-radius: 15px;
+  color: white;
+  height: 60px;
+  width:170px;
+  font-weight: bold;
+  font-size: 22px;
+  border: none;
+  position: relative;
+  top: 550px;
+}
+
+.btn1 { left: 200px; }
+.btn2 { left: 520px; }
+.btn3 { left: 840px; }
+
+/* ==================== DARK THEME ==================== */
+body.dark-theme {
+  background-color: #343535;
+}
+
+body.dark-theme .head2 {
+  color: #bebfd1;
+}
+
+body.dark-theme #result {
+  color: #2751a2;
+}
+
+body.dark-theme .btn1,
+body.dark-theme .btn2,
+body.dark-theme .btn3 {
+  background-color: #2751a2;
+  color: white;
+}
+
+body.dark-theme .vs {
+  color: white;
+}
+body.dark-theme #result {
+  background-color: #343535;
+}
+body.dark-theme #pscore, body.dark-theme #cscore {
+  background-color: #343535;
+  color: white;
+}
+body.dark-theme .reset {
+  background-color: #343535;
+  color: rgb(235, 231, 231);
+}
+body.dark-theme .player, body.dark-theme .computer {
+  color: white;
+}
+body.dark-theme .option {
+  color: white;
+}
+body.dark-theme .play{
+  background-color: #2751a2; 
+  border-radius: 15px; 
+  color: white; 
+  height: 90px; 
+  width:180px; 
+  margin: 20px; 
+  position: absolute; 
+  top: 220px; 
+  left: 300px; 
+  font-size: 30px; 
+  font-weight: bold;
+}
+body.dark-theme .para{
+  position: absolute; 
+  top: 150px; 
+  left: 130px; 
+  font-size: 40px; 
+  font-weight: bold; 
+  color: #bebfd1; 
+  position: absolute; 
+  left: 550px; 
+  top: 200px;
+}
